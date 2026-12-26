@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rose Ndicu — AI Enthusiast · Creative Writer · Sales Professional</title>
+<meta name="description" content="Portfolio of Rose Ndicu — AI projects, automations, poems, and writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== ANIMATED BACKDROP ===================== -->
+<div class="bg-field" aria-hidden="true">
+  <div class="bg-thread bg-thread--1"></div>
+  <div class="bg-thread bg-thread--2"></div>
+  <div class="bg-grain"></div>
+</div>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav__mark" aria-label="Rose Ndicu — home">
+    <svg class="mark-rose" width="28" height="28" viewBox="0 0 60 60" fill="none">
+      <path class="rose-line" d="M30 42 C22 42 16 36 16 28 C16 20 22 15 28 16 C24 18 22 22 24 26 C26 22 30 20 34 22 C31 24 30 28 32 31 C36 29 40 24 40 18 C40 12 35 8 29 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path class="rose-stem" d="M30 42 L30 56" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path class="rose-leaf" d="M30 49 C34 49 37 46 37 43" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </svg>
+    <span>Rose Ndicu</span>
+  </a>
+
+  <nav class="nav__links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#poems">Poems</a>
+    <a href="#blog">Blog</a>
+    <a href="#resume">Resume</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="nav__tools">
+    <button class="icon-btn" id="searchToggle" aria-label="Search site" title="Search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="icon-btn" id="themeToggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+      <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="icon-btn nav__burger" id="navBurger" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <!-- Search overlay -->
+  <div class="search-panel" id="searchPanel">
+    <input type="text" id="searchInput" placeholder="Search projects, poems, articles…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== HOME ===================== -->
+<section id="home" class="hero">
+  <div class="hero__inner">
+    <p class="eyebrow">Portfolio &amp; journal</p>
+    <div class="hero__grid">
+      <div class="hero__photo-wrap">
+        <div class="hero__photo">
+          <!-- Replace src with Rose's professional photo -->
+          <img src="https://placehold.co/480x600/1d1f29/c9a15a?text=Rose+Ndicu&font=raleway" alt="Professional photo of Rose Ndicu">
+        </div>
+        <svg class="hero__rose-large" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+          <path class="rose-line" d="M30 42 C22 42 16 36 16 28 C16 20 22 15 28 16 C24 18 22 22 24 26 C26 22 30 20 34 22 C31 24 30 28 32 31 C36 29 40 24 40 18 C40 12 35 8 29 9" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        </svg>
+      </div>
+      <div class="hero__copy">
+        <h1>Hi, I'm <span class="ital">Rose</span>.<br>I build with AI, write with feeling, and sell with purpose.</h1>
+        <p class="hero__tagline">
+          <span>AI Enthusiast</span><i>·</i><span>Creative Writer</span><i>·</i><span>Sales Professional</span><i>·</i><span>Tech Learner</span>
+        </p>
+        <p class="hero__welcome">Welcome — this is where my automations, my poems, and my work in progress all live in one place. Have a look around.</p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">See my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>About Me</h2>
+  </div>
+  <div class="about__grid">
+    <div class="about__story">
+      <h3>Who I am</h3>
+      <p>[Write 2–3 sentences here on who you are — your background, what drives you, and how people would describe working with you.]</p>
+
+      <h3>My journey</h3>
+      <p>[Tell the story of how you got here — sales, then discovering AI and writing, the turning points, what you're building toward now.]</p>
+
+      <h3>Skills</h3>
+      <div class="chips">
+        <span class="chip">AI Tools &amp; Prompting</span>
+        <span class="chip">n8n Automation</span>
+        <span class="chip">Sales &amp; Client Relations</span>
+        <span class="chip">Web Development</span>
+        <span class="chip">Creative Writing</span>
+        <span class="chip">Robotics Basics</span>
+      </div>
+
+      <h3>Goals</h3>
+      <p>[Where you're headed next — roles, projects, or skills you're working toward.]</p>
+    </div>
+
+    <aside class="about__facts">
+      <div class="fact-card">
+        <p class="fact-card__label">Based in</p>
+        <p class="fact-card__value">[City, Country]</p>
+      </div>
+      <div class="fact-card">
+        <p class="fact-card__label">Currently</p>
+        <p class="fact-card__value">[Role / what you're learning]</p>
+      </div>
+      <div class="fact-card">
+        <p class="fact-card__label">Open to</p>
+        <p class="fact-card__value">[Opportunities you want]</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="section section--surface">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>Projects</h2>
+  </div>
+  <div class="filter-row" data-filter-group="projects">
+    <button class="filter-btn is-active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="ai">AI Projects</button>
+    <button class="filter-btn" data-filter="automation">n8n Automations</button>
+    <button class="filter-btn" data-filter="web">Websites</button>
+    <button class="filter-btn" data-filter="code">Coding</button>
+    <button class="filter-btn" data-filter="robotics">Robotics</button>
+  </div>
+
+  <div class="card-grid" id="projectsGrid">
+    <article class="card" data-cat="ai">
+      <p class="card__tag mono">AI Project</p>
+      <h3>[Project name]</h3>
+      <p>[One or two lines on the problem it solves and what you used to build it.]</p>
+      <a href="#" class="card__link">View project →</a>
+    </article>
+    <article class="card" data-cat="automation">
+      <p class="card__tag mono">n8n Automation</p>
+      <h3>[Automation name]</h3>
+      <p>[What triggers it, what it connects, and what it saves you time on.]</p>
+      <a href="#" class="card__link">View project →</a>
+    </article>
+    <article class="card" data-cat="web">
+      <p class="card__tag mono">Website</p>
+      <h3>[Site name]</h3>
+      <p>[Who it was built for and what it does.]</p>
+      <a href="#" class="card__link">View project →</a>
+    </article>
+    <article class="card" data-cat="code">
+      <p class="card__tag mono">Coding Project</p>
+      <h3>[Project name]</h3>
+      <p>[Language/stack, and what the project does.]</p>
+      <a href="#" class="card__link">View project →</a>
+    </article>
+    <article class="card" data-cat="robotics">
+      <p class="card__tag mono">Robotics</p>
+      <h3>[Project name]</h3>
+      <p>[What it does and what you built or learned.]</p>
+      <a href="#" class="card__link">View project →</a>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== POEMS ===================== -->
+<section id="poems" class="section">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>Poems</h2>
+  </div>
+  <p class="section__intro">A few pieces, sorted the way they were felt.</p>
+
+  <div class="filter-row" data-filter-group="poems">
+    <button class="filter-btn is-active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="love">Love</button>
+    <button class="filter-btn" data-filter="motivation">Motivation</button>
+    <button class="filter-btn" data-filter="life">Life</button>
+    <button class="filter-btn" data-filter="faith">Faith</button>
+  </div>
+
+  <div class="poem-grid" id="poemsGrid">
+    <article class="poem-card" data-cat="love">
+      <p class="card__tag mono">Love</p>
+      <h3>[Poem title]</h3>
+      <p class="poem-excerpt">[First line or two of the poem, as a preview…]</p>
+      <button class="card__link poem-download" data-poem="poem-1">Download PDF ↓</button>
+    </article>
+    <article class="poem-card" data-cat="motivation">
+      <p class="card__tag mono">Motivation</p>
+      <h3>[Poem title]</h3>
+      <p class="poem-excerpt">[First line or two of the poem, as a preview…]</p>
+      <button class="card__link poem-download" data-poem="poem-2">Download PDF ↓</button>
+    </article>
+    <article class="poem-card" data-cat="life">
+      <p class="card__tag mono">Life</p>
+      <h3>[Poem title]</h3>
+      <p class="poem-excerpt">[First line or two of the poem, as a preview…]</p>
+      <button class="card__link poem-download" data-poem="poem-3">Download PDF ↓</button>
+    </article>
+    <article class="poem-card" data-cat="faith">
+      <p class="card__tag mono">Faith</p>
+      <h3>[Poem title]</h3>
+      <p class="poem-excerpt">[First line or two of the poem, as a preview…]</p>
+      <button class="card__link poem-download" data-poem="poem-4">Download PDF ↓</button>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== BLOG ===================== -->
+<section id="blog" class="section section--surface">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>Blog</h2>
+  </div>
+  <div class="card-grid" id="blogGrid">
+    <article class="card" data-cat="ai">
+      <p class="card__tag mono">AI</p>
+      <h3>[Article title]</h3>
+      <p>[Short summary of the article.]</p>
+      <a href="#" class="card__link">Read more →</a>
+    </article>
+    <article class="card" data-cat="tech">
+      <p class="card__tag mono">Technology</p>
+      <h3>[Article title]</h3>
+      <p>[Short summary of the article.]</p>
+      <a href="#" class="card__link">Read more →</a>
+    </article>
+    <article class="card" data-cat="growth">
+      <p class="card__tag mono">Personal Growth</p>
+      <h3>[Article title]</h3>
+      <p>[Short summary of the article.]</p>
+      <a href="#" class="card__link">Read more →</a>
+    </article>
+    <article class="card" data-cat="productivity">
+      <p class="card__tag mono">Productivity</p>
+      <h3>[Article title]</h3>
+      <p>[Short summary of the article.]</p>
+      <a href="#" class="card__link">Read more →</a>
+    </article>
+    <article class="card" data-cat="school">
+      <p class="card__tag mono">School Project</p>
+      <h3>[Article title]</h3>
+      <p>[Short summary of the article.]</p>
+      <a href="#" class="card__link">Read more →</a>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== RESUME ===================== -->
+<section id="resume" class="section resume">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>Resume / CV</h2>
+  </div>
+  <div class="resume__panel">
+    <div>
+      <h3>Take a copy with you</h3>
+      <p>My full resume, up to date and ready to share with your team.</p>
+    </div>
+    <!-- Replace href with the actual path to your CV file -->
+    <a href="assets/Rose-Ndicu-CV.pdf" download class="btn btn--primary">Download CV ↓</a>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section id="gallery" class="section section--surface">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>Gallery</h2>
+  </div>
+  <p class="section__intro">Moments from projects, events, and certificates.</p>
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item"><img src="https://placehold.co/400x400/1d1f29/9a97a6?text=Project" alt="Project photo"></div>
+    <div class="gallery-item"><img src="https://placehold.co/400x500/1d1f29/9a97a6?text=Event" alt="Event photo"></div>
+    <div class="gallery-item"><img src="https://placehold.co/400x400/1d1f29/9a97a6?text=Certificate" alt="Certificate"></div>
+    <div class="gallery-item"><img src="https://placehold.co/400x300/1d1f29/9a97a6?text=Achievement" alt="Achievement"></div>
+    <div class="gallery-item"><img src="https://placehold.co/400x500/1d1f29/9a97a6?text=Project" alt="Project photo"></div>
+    <div class="gallery-item"><img src="https://placehold.co/400x400/1d1f29/9a97a6?text=Event" alt="Event photo"></div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section testimonials">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>What people say</h2>
+  </div>
+  <div class="testimonial-slider">
+    <button class="t-arrow t-arrow--prev" id="tPrev" aria-label="Previous testimonial">‹</button>
+    <div class="t-viewport">
+      <div class="t-track" id="tTrack">
+        <blockquote class="testimonial">
+          <p>“[Quote from a manager, client, or collaborator about working with Rose.]”</p>
+          <cite>— [Name, Role]</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>“[Another testimonial goes here.]”</p>
+          <cite>— [Name, Role]</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>“[A third testimonial goes here.]”</p>
+          <cite>— [Name, Role]</cite>
+        </blockquote>
+      </div>
+    </div>
+    <button class="t-arrow t-arrow--next" id="tNext" aria-label="Next testimonial">›</button>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section section--surface">
+  <div class="section__head">
+    <span class="section__mark" aria-hidden="true">✦</span>
+    <h2>Contact</h2>
+  </div>
+  <div class="contact__grid">
+    <div class="contact__links">
+      <a class="contact__link" href="mailto:rose@example.com">
+        <span class="contact__label mono">Email</span>
+        <span>rose@example.com</span>
+      </a>
+      <a class="contact__link" href="https://linkedin.com/in/rosendicu" target="_blank" rel="noopener">
+        <span class="contact__label mono">LinkedIn</span>
+        <span>linkedin.com/in/rosendicu</span>
+      </a>
+      <a class="contact__link" href="https://github.com/rosendicu" target="_blank" rel="noopener">
+        <span class="contact__label mono">GitHub</span>
+        <span>github.com/rosendicu</span>
+      </a>
+    </div>
+    <form class="contact__form" id="contactForm">
+      <label for="cf-name">Name</label>
+      <input type="text" id="cf-name" name="name" required>
+      <label for="cf-email">Email</label>
+      <input type="email" id="cf-email" name="email" required>
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" rows="4" required></textarea>
+      <button type="submit" class="btn btn--primary">Send message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__mark">
+    <svg width="20" height="20" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M30 42 C22 42 16 36 16 28 C16 20 22 15 28 16 C24 18 22 22 24 26 C26 22 30 20 34 22 C31 24 30 28 32 31 C36 29 40 24 40 18 C40 12 35 8 29 9" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+  </div>
+  <p>Rose Ndicu · Built by hand with HTML, CSS &amp; JavaScript</p>
+  <p class="visitor-count mono" id="visitorCount">Visitor #—</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
